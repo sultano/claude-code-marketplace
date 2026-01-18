@@ -14,7 +14,7 @@ In a Claude Code session, run:
 
 | Plugin | Description |
 |--------|-------------|
-| [prompt-me-less](https://github.com/sultano/claude-code-prompt-me-less) | Auto-approves safe commands, asks for dangerous ones |
+| [prompt-me-less](https://github.com/sultano/claude-code-prompt-me-less) | Auto-approves safe commands, prompts for others |
 
 ### Install a plugin
 

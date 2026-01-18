@@ -10,7 +10,7 @@
         "source": "github",
         "repo": "sultano/claude-code-prompt-me-less"
       },
-      "description": "Auto-approves safe commands, asks for dangerous ones",
+      "description": "Auto-approves safe commands, prompts for others",
       "version": "1.0.0"
     }
   ]
