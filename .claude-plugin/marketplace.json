@@ -12,6 +12,15 @@
       },
       "description": "Auto-approves safe commands, prompts for others",
       "version": "1.0.0"
+    },
+    {
+      "name": "sultano-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "sultano/claude-code-marketplace"
+      },
+      "description": "General-purpose commands and agents for code review, git workflows, documentation, and continuous improvement",
+      "version": "1.0.0"
     }
   ]
 }

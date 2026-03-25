@@ -1,0 +1,5 @@
+{
+  "name": "sultano-toolkit",
+  "description": "General-purpose commands and agents for code review, git workflows, documentation, and continuous improvement",
+  "version": "1.0.0"
+}
